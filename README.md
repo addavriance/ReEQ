@@ -103,3 +103,7 @@ npm run build
 
 This project was inspired by the original Ears Audio Toolkit.
 The codebase has been completely rewritten using modern technologies and Manifest V3 compliance.
+
+## Privacy
+
+See the [ReEQ Privacy Policy](PRIVACY.md).
