@@ -36,11 +36,6 @@ export function GainLine() {
 
     const y = gainToY(gainDB);
 
-    // Debug: log gain values
-    useEffect(() => {
-        console.log('[GainLine] Linear gain:', gain.toFixed(3), '| dB:', gainDB.toFixed(1), '| Y:', y.toFixed(1), '| Range:', MIN_GAIN, 'to', MAX_GAIN);
-    }, [gain, gainDB, y]);
-
     /**
      * Check if mouse is over the line
      */

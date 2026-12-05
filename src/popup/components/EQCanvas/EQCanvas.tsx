@@ -47,7 +47,12 @@ export function EQCanvas({
     const isVisualizerEnabled = useEQStore((state) => state.ui.isVisualizerEnabled);
 
     const [draggedDotIndex, setDraggedDotIndex] = useState<number | null>(null);
-    const fftData = useFFTData(isVisualizerEnabled);
+    const spectrumTabId = useEQStore(({tabs, ui}) =>
+        ui.isVisualizerEnabled && tabs.currentTabId !== null && tabs.activeTabs.includes(tabs.currentTabId)
+            ? tabs.currentTabId
+            : null
+    );
+    const fftData = useFFTData(spectrumTabId);
 
     // Используем ref'ы для часто меняющихся данных
     const filtersRef = useRef(filters);
